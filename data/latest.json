@@ -104,8 +104,8 @@
  },
  "post": {
   "date": "2026-12-01",
-  "ts": "2026-12-01 15:30",
-  "score": 50,
+  "ts": "2026-12-01 22:48",
+  "score": 59,
   "label": "偏多",
   "signals": [
    {
@@ -119,10 +119,10 @@
    {
     "key": "ai_tw",
     "name": "台股 AI 概念股",
-    "value": "—",
-    "score": null,
+    "value": "+2.04%",
+    "score": 2,
     "weight": 2.0,
-    "note": "沒有資料"
+    "note": "19 檔平均，上漲 9、下跌 7；最強 欣興 +10.00%，最弱 緯穎 -4.32%"
    },
    {
     "key": "ma",
@@ -138,12 +138,12 @@
     "value": "1.23 倍",
     "score": 1,
     "weight": 1.0,
-    "note": "成交 10,409 億，前 5 日平均 8,444 億；1.2 倍以上算放量"
+    "note": "成交 10,428 億，前 5 日平均 8,444 億；1.2 倍以上算放量"
    },
    {
     "key": "foreign",
     "name": "外資",
-    "value": "+17.0 億",
+    "value": "+17.6 億",
     "score": 0,
     "weight": 2.0,
     "note": "買超或賣超 50 億以上 ±1、200 億以上 ±2"
@@ -151,7 +151,7 @@
    {
     "key": "trust",
     "name": "投信",
-    "value": "+238.3 億",
+    "value": "+245.8 億",
     "score": 2,
     "weight": 1.0,
     "note": "買超或賣超 20 億以上 ±1、80 億以上 ±2"
@@ -165,13 +165,11 @@
     "note": "連 3 天以上 ±1、5 天以上 ±2"
    }
   ],
-  "errors": [
-   "個股收盤：RemoteDisconnected: Remote end closed connection without response"
-  ],
+  "errors": [],
   "scheduled": true
  },
  "emailed": {
-  "post": "2026-11-30",
+  "post": "2026-12-01",
   "pre": "2026-12-01"
  },
  "tries": {
@@ -181,7 +179,7 @@
   ],
   "post": [
    "2026-12-01",
-   1
+   2
   ]
  }
 }
