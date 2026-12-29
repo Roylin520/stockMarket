@@ -104,7 +104,7 @@
  },
  "post": {
   "date": "2026-12-29",
-  "ts": "2026-12-29 15:16",
+  "ts": "2026-12-29 15:30",
   "score": 86,
   "label": "強烈偏多",
   "signals": [
@@ -119,10 +119,10 @@
    {
     "key": "ai_tw",
     "name": "台股 AI 概念股",
-    "value": "+4.66%",
+    "value": "+4.91%",
     "score": 2,
     "weight": 2.0,
-    "note": "17 檔平均，上漲 16、下跌 1；最強 川湖 +9.97%，最弱 廣達 -1.18%"
+    "note": "19 檔平均，上漲 18、下跌 1；最強 雙鴻 +10.00%，最弱 廣達 -1.18%"
    },
    {
     "key": "ma",
@@ -166,15 +166,12 @@
    }
   ],
   "errors": [
-   "上櫃股票收盤：URLError: <urlopen error [Errno 104] Connection reset by peer>",
-   "個股籌碼：TimeoutError: The read operation timed out",
-   "5274：NotReady: 今天的收盤資料裡沒有這個代號（代號錯誤或今天沒有成交）",
-   "3324：NotReady: 今天的收盤資料裡沒有這個代號（代號錯誤或今天沒有成交）"
+   "個股法人買賣超尚未公布：fund/T86 {'date': '20261229', 'selectType': 'ALLBUT0999'}: 很抱歉，沒有符合條件的資料!"
   ],
   "scheduled": true
  },
  "emailed": {
-  "post": "2026-12-28",
+  "post": "2026-12-29",
   "pre": "2026-12-29"
  },
  "tries": {
@@ -184,7 +181,7 @@
   ],
   "post": [
    "2026-12-29",
-   1
+   2
   ]
  }
 }
